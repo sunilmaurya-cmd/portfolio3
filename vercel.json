@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/lanyard/:path*", "destination": "https://api.lanyard.rest/:path*" }]
+}
